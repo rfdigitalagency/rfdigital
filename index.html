@@ -1,608 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RF Digital — Web Design & Local SEO in Casselberry, FL</title>
-<meta name="description" content="Websites, Google Business Profiles, and review systems for Central Florida small businesses. Built by hand in Casselberry, owned by you. Packages from $700.">
-<meta property="og:title" content="RF Digital — Web Design & Local SEO, Casselberry FL">
-<meta property="og:description" content="Your customers are searching. Make sure they find you. Websites, Google Business Profiles, and review systems for Central Florida businesses.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RF Digital | Custom websites, Casselberry FL</title>
+<meta name="description" content="Custom websites for small businesses, designed and built by Ryan Forrestal in Casselberry, Florida. No templates. New sites run $3,000 to $5,000.">
+<link rel="canonical" href="https://www.rfdigitalagency.com/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/logo.png">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#0C0D10; --raise:#14161C; --raise2:#191C24; --line:#242833;
-  --text:#F2F1ED; --mut:#99A0AC; --blue:#2D7FF9; --blue-soft:rgba(45,127,249,.14);
-  --radius:14px; --maxw:1120px;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  background:var(--ink); color:var(--text);
-  font-family:'Inter',system-ui,-apple-system,sans-serif;
-  font-size:16.5px; line-height:1.6; -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
-h1,h2,h3{font-family:'Archivo',sans-serif; line-height:1.06; letter-spacing:-.015em}
-img{max-width:100%; display:block}
-a{color:inherit}
-.wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px}
-
-/* ---------- header ---------- */
-header{
-  position:fixed; top:0; left:0; right:0; z-index:50;
-  backdrop-filter:blur(14px); background:rgba(12,13,16,.72);
-  border-bottom:1px solid transparent; transition:border-color .3s;
-}
-header.scrolled{border-color:var(--line)}
-.nav{display:flex; align-items:center; justify-content:space-between; height:68px}
-.brand{display:flex; align-items:center; gap:12px; text-decoration:none; font-family:'Archivo'; font-weight:700; letter-spacing:.02em}
-.brand img{width:38px; height:38px}
-.nav-cta{
-  font-size:14px; font-weight:600; text-decoration:none;
-  padding:9px 18px; border:1px solid var(--line); border-radius:99px;
-  transition:border-color .25s, background .25s;
-}
-.nav-cta:hover{border-color:var(--blue); background:var(--blue-soft)}
-
-/* ---------- hero ---------- */
-.hero{position:relative; padding:150px 0 96px; overflow:hidden}
-.hero-glow{
-  position:absolute; width:720px; height:720px; border-radius:50%;
-  background:radial-gradient(circle, rgba(45,127,249,.13) 0%, transparent 62%);
-  top:-220px; right:-180px; pointer-events:none;
-}
-.hero-grid{display:grid; grid-template-columns:1.08fr .92fr; gap:56px; align-items:center; position:relative}
-.eyebrow{
-  font-size:12.5px; font-weight:600; letter-spacing:.16em; text-transform:uppercase;
-  color:var(--blue); margin-bottom:18px;
-}
-.hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem); font-weight:900; margin-bottom:20px}
-.hero h1 em{font-style:normal; color:var(--blue)}
-.sub{color:var(--mut); font-size:1.13rem; max-width:34rem; margin-bottom:34px}
-.btn{
-  display:inline-flex; align-items:center; gap:10px;
-  font-family:'Archivo'; font-weight:700; font-size:15.5px; text-decoration:none;
-  background:var(--blue); color:#fff; padding:15px 30px; border-radius:99px;
-  transition:transform .18s ease, box-shadow .18s ease; will-change:transform;
-  box-shadow:0 8px 28px rgba(45,127,249,.28);
-}
-.btn:hover{box-shadow:0 12px 36px rgba(45,127,249,.4)}
-.btn.ghost{background:transparent; color:var(--text); border:1px solid var(--line); box-shadow:none}
-.btn.ghost:hover{border-color:var(--blue)}
-
-/* signature: live search demo */
-.search-demo{
-  background:var(--raise); border:1px solid var(--line); border-radius:var(--radius);
-  padding:26px; box-shadow:0 30px 80px rgba(0,0,0,.45);
-}
-.demo-label{font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--mut); margin-bottom:16px; font-weight:600}
-.searchbar{
-  display:flex; align-items:center; gap:12px;
-  background:var(--raise2); border:1px solid var(--line); border-radius:99px;
-  padding:13px 20px; font-size:15.5px; color:var(--text);
-}
-.searchbar svg{flex:none; opacity:.55}
-#typed{min-height:1.4em}
-#typed::after{content:'|'; color:var(--blue); animation:blink 1s step-end infinite}
-@keyframes blink{50%{opacity:0}}
-.result{
-  margin-top:16px; background:var(--raise2); border:1px solid var(--line);
-  border-radius:12px; padding:18px 20px;
-  opacity:0; transform:translateY(10px); transition:opacity .45s ease, transform .45s ease;
-}
-.result.show{opacity:1; transform:none}
-.result .rname{font-weight:600; font-size:16px}
-.stars{color:#F5B942; font-size:14px; letter-spacing:2px}
-.result .meta{color:var(--mut); font-size:13.5px; margin-top:3px}
-.result .chip{
-  display:inline-block; margin-top:12px; font-size:13px; font-weight:600;
-  color:var(--blue); background:var(--blue-soft); border-radius:99px; padding:5px 14px;
-}
-.demo-foot{margin-top:16px; font-size:13.5px; color:var(--mut)}
-.demo-foot strong{color:var(--text)}
-
-/* ---------- proof strip ---------- */
-.proof{border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--raise)}
-.proof .wrap{
-  display:flex; flex-wrap:wrap; gap:10px 38px; justify-content:center;
-  padding:16px 24px; font-size:14px; color:var(--mut);
-}
-.proof b{color:var(--text); font-weight:600}
-.proof .dot{color:var(--blue)}
-
-/* ---------- shared section rhythm ---------- */
-section.block{padding:96px 0}
-.sec-head{margin-bottom:52px; max-width:40rem}
-.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem); font-weight:900; margin-bottom:14px}
-.sec-head p{color:var(--mut)}
-
-/* ---------- work ---------- */
-.work-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
-.card{
-  background:var(--raise); border:1px solid var(--line); border-radius:var(--radius);
-  overflow:hidden; transition:transform .25s ease, border-color .25s ease;
-}
-.card:hover{transform:translateY(-5px); border-color:#39404f}
-.card.feature{grid-column:1 / -1; display:grid; grid-template-columns:1.15fr .85fr}
-.browser{background:var(--raise2); border-bottom:1px solid var(--line)}
-.card.feature .browser{border-bottom:none; border-right:1px solid var(--line)}
-.chrome{display:flex; align-items:center; gap:6px; padding:11px 14px; border-bottom:1px solid var(--line)}
-.chrome i{width:9px; height:9px; border-radius:50%; background:#3a3f4c}
-.chrome .url{
-  margin-left:10px; font-size:11.5px; color:var(--mut);
-  background:var(--ink); border-radius:99px; padding:3px 12px;
-}
-.shot{aspect-ratio:16/10; position:relative; background:var(--ink)}
-.shot img{width:100%; height:100%; object-fit:cover; object-position:top}
-.shot.empty img{display:none}
-.shot.empty::after{
-  content:'Site screenshot'; position:absolute; inset:0;
-  display:flex; align-items:center; justify-content:center;
-  color:#4a5160; font-size:13px; letter-spacing:.08em; text-transform:uppercase;
-  background:
-    linear-gradient(135deg, var(--raise2) 25%, transparent 25%) -10px 0/20px 20px,
-    linear-gradient(225deg, var(--raise2) 25%, transparent 25%) -10px 0/20px 20px;
-}
-.card-body{padding:24px 26px 28px}
-.card-body .tag{font-size:11.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--blue)}
-.card-body h3{font-size:1.35rem; margin:10px 0 8px}
-.card-body p{color:var(--mut); font-size:14.5px}
-.card-body .live{
-  display:inline-block; margin-top:16px; font-size:14px; font-weight:600;
-  color:var(--text); text-decoration:none; border-bottom:2px solid var(--blue); padding-bottom:2px;
-}
-.card.feature .card-body{display:flex; flex-direction:column; justify-content:center}
-.stat-row{display:flex; gap:26px; margin-top:18px}
-.stat-row div b{font-family:'Archivo'; font-size:1.5rem; font-weight:900; display:block}
-.stat-row div span{font-size:12.5px; color:var(--mut)}
-
-/* ---------- offers ---------- */
-.offers{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
-.offer{
-  background:var(--raise); border:1px solid var(--line); border-radius:var(--radius);
-  padding:30px 28px;
-}
-.offer .ic{
-  width:44px; height:44px; border-radius:12px; background:var(--blue-soft);
-  display:flex; align-items:center; justify-content:center; margin-bottom:20px;
-}
-.offer h3{font-size:1.2rem; margin-bottom:8px}
-.offer p{color:var(--mut); font-size:14.5px}
-.price-line{text-align:center; margin-top:36px; color:var(--mut)}
-.price-line b{color:var(--text); font-family:'Archivo'}
-
-/* ---------- why ---------- */
-.why{background:var(--raise); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
-.why-grid{display:grid; grid-template-columns:340px 1fr; gap:56px; align-items:center}
-.portrait{border-radius:var(--radius); overflow:hidden; border:1px solid var(--line)}
-.why h2{font-size:clamp(1.8rem,3.2vw,2.4rem); font-weight:900; margin-bottom:20px}
-.why p{color:var(--mut); font-size:1.08rem; margin-bottom:14px}
-.why p strong{color:var(--text)}
-.sig{font-family:'Archivo'; font-weight:700; margin-top:10px}
-.sig span{display:block; font-family:'Inter'; font-weight:400; font-size:13.5px; color:var(--mut)}
-
-/* ---------- process ---------- */
-.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; counter-reset:step}
-.step{position:relative; padding:28px 26px; background:var(--raise); border:1px solid var(--line); border-radius:var(--radius)}
-.step::before{
-  counter-increment:step; content:counter(step,decimal-leading-zero);
-  font-family:'Archivo'; font-weight:900; font-size:2.6rem; color:var(--blue-soft);
-  -webkit-text-stroke:1px var(--blue); position:absolute; top:16px; right:20px; line-height:1;
-}
-.step h3{font-size:1.1rem; margin-bottom:6px}
-.step p{color:var(--mut); font-size:14.5px}
-
-/* ---------- contact ---------- */
-.contact{text-align:center}
-.contact h2{font-size:clamp(2rem,4.4vw,3.2rem); font-weight:900; margin-bottom:14px}
-.contact .sub{margin:0 auto 38px}
-.contact-btns{display:flex; gap:14px; justify-content:center; flex-wrap:wrap}
-.contact-btns .btn{min-width:170px; justify-content:center}
-.tel-line{margin-top:26px; color:var(--mut); font-size:15px}
-.tel-line a{color:var(--text); font-weight:600; text-decoration:none; border-bottom:1px solid var(--line)}
-.serve{margin-top:10px; font-size:13.5px; color:var(--mut)}
-
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--line); padding:34px 0}
-footer .wrap{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px}
-footer .brand img{width:30px; height:30px}
-footer p{color:var(--mut); font-size:13.5px}
-
-/* ---------- sticky text pill ---------- */
-.pill{
-  position:fixed; right:20px; bottom:20px; z-index:60;
-  display:flex; align-items:center; gap:9px;
-  background:var(--blue); color:#fff; text-decoration:none;
-  font-family:'Archivo'; font-weight:700; font-size:14.5px;
-  padding:13px 22px; border-radius:99px;
-  box-shadow:0 10px 32px rgba(45,127,249,.45);
-  opacity:0; transform:translateY(16px); pointer-events:none;
-  transition:opacity .3s, transform .3s;
-}
-.pill.on{opacity:1; transform:none; pointer-events:auto}
-
-/* ---------- capabilities showcase ---------- */
-.card.cap{grid-column:span 2; display:grid; grid-template-columns:1fr 1fr; align-items:stretch}
-.cap-stage{position:relative; background:var(--raise2); border-right:1px solid var(--line); overflow:hidden; min-height:340px}
-.cap-frame{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:28px}
-.scene{
-  position:absolute; width:min(280px,80%); display:flex; flex-direction:column; gap:11px;
-  opacity:0; transform:translateY(14px) scale(.98); pointer-events:none;
-  transition:opacity .5s ease, transform .5s ease;
-}
-.scene.on{opacity:1; transform:none}
-.scene.out{opacity:0; transform:translateY(-14px) scale(.98)}
-.scene[data-scene="0"]{gap:13px}
-.cap-btn{
-  background:var(--raise); border:1px solid var(--line); border-radius:11px;
-  padding:15px 18px; font-family:'Archivo'; font-weight:700; font-size:15px; text-align:center;
-  transition:background .2s, border-color .2s, transform .12s;
-}
-.cap-btn.hit{background:var(--blue); border-color:var(--blue); color:#fff; transform:scale(.97)}
-.cap-h{font-family:'Archivo'; font-weight:900; font-size:16px; margin-bottom:2px}
-.cap-field{
-  background:var(--raise); border:1px solid var(--line); border-radius:9px;
-  padding:12px 14px; font-size:13.5px; color:var(--mut);
-}
-.cap-field.sm{flex:1}
-.cap-row{display:flex; gap:9px}
-.cap-card{color:var(--text); letter-spacing:1px}
-.cap-cta{
-  background:var(--blue); color:#fff; border-radius:9px; padding:12px 14px;
-  font-family:'Archivo'; font-weight:700; font-size:14px; text-align:center; margin-top:2px;
-}
-.cap-bubble{max-width:82%; padding:10px 14px; border-radius:13px; font-size:13.5px; line-height:1.4}
-.cap-bubble.in{background:var(--raise); border:1px solid var(--line); align-self:flex-start; border-bottom-left-radius:4px}
-.cap-bubble.out{background:var(--blue); color:#fff; align-self:flex-end; border-bottom-right-radius:4px}
-.cursor{
-  position:absolute; width:22px; height:22px; left:50%; top:50%; pointer-events:none; z-index:5;
-  opacity:0; transition:opacity .3s, left .55s cubic-bezier(.5,0,.2,1), top .55s cubic-bezier(.5,0,.2,1);
-}
-.cursor::after{
-  content:''; position:absolute; inset:0;
-  background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white' stroke='%230C0D10' stroke-width='1.5'%3E%3Cpath d='M5 3l14 8-6 1.5L11 19 5 3z'/%3E%3C/svg%3E");
-  filter:drop-shadow(0 2px 4px rgba(0,0,0,.5));
-}
-.cursor.show{opacity:1}
-.cursor.tap{transform:scale(.82)}
-.card.cap .card-body{display:flex; flex-direction:column; justify-content:center}
-.card.cap .card-body h3 em, .why em{font-style:italic; color:var(--blue)}
-
-/* ---------- reveal ---------- */
-.rv{opacity:0; transform:translateY(22px); transition:opacity .6s ease, transform .6s ease}
-.rv.in{opacity:1; transform:none}
-@media (prefers-reduced-motion: reduce){
-  .rv{opacity:1; transform:none; transition:none}
-  html{scroll-behavior:auto}
-  #typed::after{animation:none}
-}
-
-/* ---------- mobile ---------- */
-@media (max-width:900px){
-  .hero{padding:120px 0 64px}
-  .hero-grid{grid-template-columns:1fr; gap:40px}
-  .work-grid,.offers,.steps{grid-template-columns:1fr}
-  .card.feature{grid-template-columns:1fr}
-  .card.feature .browser{border-right:none; border-bottom:1px solid var(--line)}
-  .card.cap{grid-column:1 / -1; grid-template-columns:1fr}
-  .cap-stage{border-right:none; border-bottom:1px solid var(--line); min-height:300px}
-  .why-grid{grid-template-columns:1fr; gap:34px}
-  .portrait{max-width:340px}
-  section.block{padding:68px 0}
-}
-</style>
+<meta property="og:title" content="RF Digital | Custom websites, Casselberry FL">
+<meta property="og:description" content="Custom websites for small businesses, designed and built by Ryan Forrestal in Casselberry, Florida. No templates. New sites run $3,000 to $5,000.">
+<meta property="og:url" content="https://www.rfdigitalagency.com/">
+<meta property="og:image" content="https://www.rfdigitalagency.com/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"RF Digital Agency","url":"https://www.rfdigitalagency.com/","telephone":"+1-407-592-5216","email":"ryan@rfdigitalagency.com","image":"https://www.rfdigitalagency.com/img/share.jpg","priceRange":"$3,000 to $5,000","founder":{"@type":"Person","name":"Ryan Forrestal"},"address":{"@type":"PostalAddress","addressLocality":"Casselberry","addressRegion":"FL","addressCountry":"US"},"areaServed":["Casselberry","Oviedo","Winter Springs","Seminole County","Greater Orlando"]}</script>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<header id="hd">
-  <div class="wrap nav">
-    <a class="brand" href="#"><img src="assets/logo.png" alt="RF Digital logo">RF DIGITAL</a>
-    <a class="nav-cta" href="#contact">Get in touch</a>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<div id="top"></div>
+<main id="main" tabindex="-1">
+<section class="hero" aria-label="Introduction">
+<div class="world w-rf on">
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="250" fill="#000"/><g fill="#fff" transform="translate(-4 14)"><path d="M127 134h80c35 0 57 24 57 57 0 27-16 47-40 54l51 75h-32l-49-72h-40v72h-27v-98h80c18 0 29-13 29-31s-11-30-29-30h-80z"/><path d="M277 185h115v27h-88v45h78v27h-78v70h-27z"/></g></svg><span>RF Digital</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#price">Price</a><a href="#ryan">Ryan</a></nav>
+  <a class="btn" href="#talk">Talk to Ryan</a>
 </header>
-
-<section class="hero">
-  <div class="hero-glow"></div>
-  <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow">Web design &amp; local SEO · Casselberry, FL</div>
-      <h1>Your customers are searching. <em>Make sure they find you.</em></h1>
-      <p class="sub">Websites, Google Business Profiles, and review systems for Central Florida businesses. Built by hand. Owned by you.</p>
-      <a class="btn magnetic" href="#work">See the work</a>
-    </div>
-    <div class="search-demo rv">
-      <div class="demo-label">What your customers do first</div>
-      <div class="searchbar">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-        <span id="typed"></span>
-      </div>
-      <div class="result" id="result">
-        <div class="rname" id="rname">Mike Smoke Shop 2</div>
-        <div><span class="stars">★★★★★</span> <span style="font-size:13.5px;color:var(--mut)">5.0 (82)</span></div>
-        <div class="meta" id="rmeta">Casselberry, FL · Open until 11 PM</div>
-        <span class="chip">Website</span>
-      </div>
-      <div class="demo-foot">The business that shows up <strong>wins the call.</strong> That's the whole job.</div>
-    </div>
-  </div>
+<div class="say"><h1 class="big"><span>Your website</span><span>should look</span><span>like you.</span></h1>
+  <p class="sub">I design and build custom sites for small businesses. No templates, no page builders, and you deal with the person doing the work.</p>
+  <div class="acts"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="#talk">Talk to Ryan</a></div>
+</div>
+<div class="art" aria-hidden="true"><div class="phones"><img src="img/phone-occ-420.webp" srcset="img/phone-occ-420.webp 420w, img/phone-occ-780.webp 780w" sizes="(max-width:760px) 37vw, 20.5vw" width="390" height="844" alt=""><img src="img/phone-ms-420.webp" srcset="img/phone-ms-420.webp 420w, img/phone-ms-780.webp 780w" sizes="(max-width:760px) 37vw, 20.5vw" width="390" height="844" alt=""><img src="img/phone-fs-420.webp" srcset="img/phone-fs-420.webp 420w, img/phone-fs-780.webp 780w" sizes="(max-width:760px) 37vw, 20.5vw" width="390" height="844" alt=""></div></div>
+</div><div class="world w-fs" inert>
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="250" fill="#76bc21"/><g fill="#000" transform="translate(-4 14)"><path d="M127 134h80c35 0 57 24 57 57 0 27-16 47-40 54l51 75h-32l-49-72h-40v72h-27v-98h80c18 0 29-13 29-31s-11-30-29-30h-80z"/><path d="M277 185h115v27h-88v45h78v27h-78v70h-27z"/></g></svg><span>RF Digital</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#price">Price</a><a href="#ryan">Ryan</a></nav>
+  <a class="btn" href="#talk">Talk to Ryan</a>
+</header>
+<div class="say"><p class="big" role="heading" aria-level="1"><span>Your website</span><span>should look</span><span>like you.</span></p>
+  <p class="sub">I design and build custom sites for small businesses. No templates, no page builders, and you deal with the person doing the work.</p>
+  <div class="acts"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="#talk">Talk to Ryan</a></div>
+</div>
+<div class="art" aria-hidden="true"><img data-src="img/hero-fs-900.webp" data-srcset="img/hero-fs-900.webp 900w, img/hero-fs-1600.webp 1600w" data-sizes="(max-width:760px) 100vw, 70vw" width="1600" height="1331" alt=""></div>
+</div><div class="world w-occ" inert>
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="250" fill="#fff"/><g fill="#1c2b3a" transform="translate(-4 14)"><path d="M127 134h80c35 0 57 24 57 57 0 27-16 47-40 54l51 75h-32l-49-72h-40v72h-27v-98h80c18 0 29-13 29-31s-11-30-29-30h-80z"/><path d="M277 185h115v27h-88v45h78v27h-78v70h-27z"/></g></svg><span>RF Digital</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#price">Price</a><a href="#ryan">Ryan</a></nav>
+  <a class="btn" href="#talk">Talk to Ryan</a>
+</header>
+<div class="say"><p class="big" role="heading" aria-level="1"><span>Your website</span><span>should look</span><span>like you.</span></p>
+  <p class="sub">I design and build custom sites for small businesses. No templates, no page builders, and you deal with the person doing the work.</p>
+  <div class="acts"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="#talk">Talk to Ryan</a></div>
+</div>
+<div class="art" aria-hidden="true"><img data-src="img/hero-occ-900.webp" data-srcset="img/hero-occ-900.webp 900w, img/hero-occ-1800.webp 1800w" data-sizes="100vw" width="1800" height="1013" alt=""></div>
+</div><div class="world w-ms" inert>
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 512 512" aria-hidden="true"><circle cx="256" cy="256" r="250" fill="#ffb61e"/><g fill="#1d0b29" transform="translate(-4 14)"><path d="M127 134h80c35 0 57 24 57 57 0 27-16 47-40 54l51 75h-32l-49-72h-40v72h-27v-98h80c18 0 29-13 29-31s-11-30-29-30h-80z"/><path d="M277 185h115v27h-88v45h78v27h-78v70h-27z"/></g></svg><span>RF Digital</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#price">Price</a><a href="#ryan">Ryan</a></nav>
+  <a class="btn" href="#talk">Talk to Ryan</a>
+</header>
+<div class="say"><p class="big" role="heading" aria-level="1"><span>Your website</span><span>should look</span><span>like you.</span></p>
+  <p class="sub">I design and build custom sites for small businesses. No templates, no page builders, and you deal with the person doing the work.</p>
+  <div class="acts"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="#talk">Talk to Ryan</a></div>
+</div>
+<div class="art" aria-hidden="true"><img data-src="img/shop-1000.webp" data-srcset="img/shop-1000.webp 1000w, img/shop-1800.webp 1800w" data-sizes="(max-width:760px) 120vw, 90vw" width="1800" height="1055" alt=""><svg viewBox="0 0 150 900" preserveAspectRatio="none" class="vw"><path fill="#cf0a0a" d="M0 0H116C150 130 138 240 108 350S62 560 112 690 142 840 122 900H0Z"/><path fill="#f4571d" d="M0 0H86C120 130 108 240 78 350S32 560 82 690 112 840 92 900H0Z"/><path fill="#ffb61e" d="M0 0H56C90 130 78 240 48 350S4 560 52 690 82 840 62 900H0Z"/><path fill="#1d0b29" d="M0 0H26C60 130 48 240 20 350S-22 560 22 690 52 840 32 900H0Z"/></svg><svg class="wave" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path fill="#cf0a0a" d="M0 46C180 -8 330 8 520 48S900 96 1080 40 1340 4 1440 34V150H0Z"/><path fill="#f4571d" d="M0 78C190 28 340 40 530 78S890 124 1090 70 1340 38 1440 64V150H0Z"/><path fill="#ffb61e" d="M0 108C200 62 350 70 540 106S880 146 1100 98 1340 70 1440 92V150H0Z"/><path fill="#1d0b29" d="M0 134C210 96 360 100 550 130S870 152 1110 124 1340 100 1440 118V151H0Z"/></svg><img data-src="img/fish-420.webp" data-srcset="img/fish-420.webp 420w" data-sizes="17vw" width="420" height="421" alt="" class="fish"></div>
+</div>
 </section>
-
-<div class="proof">
-  <div class="wrap">
-    <span><b>5.0★</b> client Google rating</span><span class="dot">•</span>
-    <span>Casselberry &amp; Oviedo</span><span class="dot">•</span>
-    <span>Built by hand, <b>owned by you</b></span>
+<div class="dress" hidden>
+  <p id="wearing">This page can dress like any business. Try one on.</p>
+  <div class="picks" role="group" aria-label="Dress this page as">
+    <button type="button" data-w="rf" aria-pressed="true"><span class="sw s-rf"></span>Itself</button>
+    <button type="button" data-w="fs" aria-pressed="false"><span class="sw s-fs"></span>FiberSprung</button>
+    <button type="button" data-w="occ" aria-pressed="false"><span class="sw s-occ"></span>Oviedo Car Care</button>
+    <button type="button" data-w="ms" aria-pressed="false"><span class="sw s-ms"></span>Mike Smoke Shop 2</button>
+    <button type="button" id="hold" hidden>Pause</button>
   </div>
 </div>
 
-<section class="block" id="work">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2>The work</h2>
-      <p>Real local businesses, real results. Every site is built from scratch for the business it serves.</p>
+<section id="work" aria-labelledby="work-h">
+<div class="lead"><h2 id="work-h">None of these could belong to anyone else.</h2>
+<p>Every business has something the one down the street can't say. I find it, then build the site around it. Each piece below is lifted from a real client site, and it works.</p></div>
+
+<article class="job j-fs">
+  <div><h3>FiberSprung</h3>
+  <p>They make a patented fiberglass dance floor, and the best part disappears the day it's installed. So their site lets you look underneath. Drag the line.</p>
+  <div class="links"><a class="link" href="fibersprung.html">How I built it</a><a class="link" href="https://fibersprung.com/">Visit fibersprung.com</a></div></div>
+  <div class="xray">
+    <img src="img/lemoyne-grid-720.webp" srcset="img/lemoyne-grid-720.webp 720w, img/lemoyne-grid-1280.webp 1280w" sizes="(max-width:900px) 100vw, 62vw" width="1280" height="853" alt="A dance studio with a black fiberglass grid laid wall to wall, before the floor goes on" loading="lazy" decoding="async">
+    <img src="img/lemoyne-marley-720.webp" srcset="img/lemoyne-marley-720.webp 720w, img/lemoyne-marley-1280.webp 1280w" sizes="(max-width:900px) 100vw, 62vw" width="1280" height="853" alt="The same studio finished, with a smooth grey dance floor" loading="lazy" decoding="async" class="over">
+    <input type="range" min="0" max="100" value="56" id="floor" aria-label="Slide to see the grid under the finished floor">
+    <span class="bar"></span><b class="l">Underneath</b><b class="r">Finished</b>
+  </div>
+</article>
+
+<article class="job j-occ">
+  <div class="bench"><img src="img/desk-occ-960.webp" srcset="img/desk-occ-960.webp 960w, img/desk-occ-1600.webp 1600w" sizes="(max-width:900px) 100vw, 56vw" width="1600" height="1000" alt="Oviedo Car Care home page: Honest work. No commission. Ever." loading="lazy" decoding="async">
+    <div class="sheet">
+      <p class="hd">Courtesy inspection: shop standards <img src="img/occ-logo-200.webp" width="200" height="140" alt="" loading="lazy"></p>
+      <ul><li>No commission, ever.</li><li>We show you the problem.</li><li>We tell you when it can wait.</li><li>24 months / 24,000 miles.</li><li>Free second opinions.</li></ul>
     </div>
-    <div class="work-grid">
-      <div class="card feature rv">
-        <div class="browser">
-          <div class="chrome"><i></i><i></i><i></i><span class="url">mikesmokeshop2.com</span></div>
-          <!-- Drop a real screenshot at assets/work-mikes.jpg -->
-          <div class="shot"><img src="assets/work-mikes.jpg" alt="Mike Smoke Shop 2 website" loading="lazy" onerror="this.parentElement.classList.add('empty')"></div>
-        </div>
-        <div class="card-body">
-          <span class="tag">Featured · Smoke shop</span>
-          <h3>Mike Smoke Shop 2</h3>
-          <p>A 5.0-star shop with 82 reviews finally has a web presence that matches. Site, Google Business Profile, and review funnel, all working together.</p>
-          <div class="stat-row">
-            <div><b>5.0★</b><span>Google rating</span></div>
-            <div><b>82</b><span>reviews</span></div>
-            <div><b>455</b><span>customer interactions</span></div>
-          </div>
-          <a class="live" href="https://www.mikesmokeshop2.com" target="_blank" rel="noopener">Visit the live site →</a>
-        </div>
-      </div>
-      <div class="card cap rv">
-        <div class="cap-stage">
-          <div class="cap-frame">
-            <!-- scene 1: contact buttons -->
-            <div class="scene" data-scene="0">
-              <div class="cap-btn" data-i="0">Find us</div>
-              <div class="cap-btn" data-i="1">Call us</div>
-              <div class="cap-btn" data-i="2">Write us</div>
-            </div>
-            <!-- scene 2: appointment -->
-            <div class="scene" data-scene="1">
-              <div class="cap-h">Book a time</div>
-              <div class="cap-field">Full name</div>
-              <div class="cap-field">Thu, 10:00 AM ▾</div>
-              <div class="cap-cta">Confirm booking</div>
-            </div>
-            <!-- scene 3: payment -->
-            <div class="scene" data-scene="2">
-              <div class="cap-h">Pay deposit</div>
-              <div class="cap-field cap-card">•••• •••• •••• 4242</div>
-              <div class="cap-row"><span class="cap-field sm">MM/YY</span><span class="cap-field sm">CVC</span></div>
-              <div class="cap-cta">Pay $50</div>
-            </div>
-            <!-- scene 4: chat -->
-            <div class="scene" data-scene="3">
-              <div class="cap-h">Chat</div>
-              <div class="cap-bubble in">Are you open Saturday?</div>
-              <div class="cap-bubble out">Yes — 9 to 3. Want a slot?</div>
-              <div class="cap-field">Type a message…</div>
-            </div>
-          </div>
-          <div class="cursor" id="cursor"></div>
-        </div>
-        <div class="card-body">
-          <span class="tag">Built to fit</span>
-          <h3>One size fits no one.</h3>
-          <p>Booking, payments, chat, click-to-call — every business needs a different mix. I build the pieces that move <em>your</em> needle, and leave out the ones that don't.</p>
-        </div>
-      </div>
-    </div>
+  </div>
+  <div><h3>Oviedo Car Care</h3>
+  <p>Nobody at this family garage earns a commission, so nobody has a reason to sell you a repair you don't need. That promise got the biggest type on the site, then its own inspection sheet. Customers can book a drop-off at midnight if they want to.</p>
+  <div class="links"><a class="link" href="oviedo-car-care.html">How I built it</a><a class="link" href="https://oviedocarcare.com/">Visit oviedocarcare.com</a></div></div>
+</article>
+
+<article class="job j-ms">
+  <div class="stage" id="stage"><div class="scene"><img src="img/shop-1000.webp" srcset="img/shop-1000.webp 1000w, img/shop-1800.webp 1800w" sizes="(max-width:760px) 620px, 100vw" width="1800" height="1055" alt="Inside Mike Smoke Shop 2, with honeycomb lights across the whole ceiling" loading="lazy" decoding="async"><div class="wash"></div><div class="tubes"></div><div class="halo"></div></div>
+  <button class="lamp" id="lamp" type="button">Mess with the lights</button><svg class="wave" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path fill="#cf0a0a" d="M0 46C180 -8 330 8 520 48S900 96 1080 40 1340 4 1440 34V150H0Z"/><path fill="#f4571d" d="M0 78C190 28 340 40 530 78S890 124 1090 70 1340 38 1440 64V150H0Z"/><path fill="#ffb61e" d="M0 108C200 62 350 70 540 106S880 146 1100 98 1340 70 1440 92V150H0Z"/><path fill="#1d0b29" d="M0 134C210 96 360 100 550 130S870 152 1110 124 1340 100 1440 118V151H0Z"/></svg></div>
+  <div class="txt"><h3>Mike Smoke Shop 2</h3>
+  <div><p>The first thing you notice in this shop is the ceiling. So it's the first thing on the site, and you can change the color. Nobody needs that button. Go on, press it.</p>
+  <div class="links"><a class="link" href="https://www.mikesmokeshop2.com/">Visit the shop's site (21 and over)</a></div></div></div>
+</article>
+</section>
+
+<section class="price" id="price" aria-labelledby="price-h">
+  <h2 id="price-h">One price, in writing, before I start.</h2>
+  <div class="cols">
+    <div><p class="sum">$3,000 to $5,000</p><p>That's the range for a new site, depending on what it has to do. You get one number after we talk, and it only changes if the job does. Half to begin, half at launch.</p></div>
+    <ul class="gets">
+      <li><b>A design made for you,</b> not a template with your logo on it</li>
+      <li><b>Right on every screen,</b> tested from phone to desktop</li>
+      <li><b>Set up for Google:</b> titles, descriptions, sitemap and structure</li>
+      <li><b>Analytics and Search Console</b> in your own accounts</li>
+      <li><b>Hosting, security certificate and launch</b> handled</li>
+      <li><b>Two rounds of changes</b> before it goes live</li>
+      <li><b>Full ownership.</b> The domain, the files and every password are yours</li>
+    </ul>
+  </div>
+  <ol class="steps">
+    <li><h3>We talk</h3><p>You tell me about the business. I ask a lot of questions.</p></li>
+    <li><h3>You get a scope</h3><p>Every page, what it's for, and the price.</p></li>
+    <li><h3>I build, two to three weeks</h3><p>The clock starts when I have your deposit, photos and logo. It ends with a complete site you can click through.</p></li>
+    <li><h3>You review</h3><p>Send me your changes. Two rounds are included.</p></li>
+    <li><h3>It launches</h3><p>I hand you the keys to everything.</p></li>
+  </ol>
+  <div class="asks">
+    <div><h3>What happens after launch?</h3><p>Take a yearly care plan and I'll look after it, or call me when you need something and pay for that job. Either way, the site is yours.</p></div>
+    <div><h3>Can you fix my Wix or WordPress site?</h3><p>I don't work inside page builders. I'd replace it with a site you own outright, and bring over whatever is worth keeping.</p></div>
+    <div><h3>Will I show up on Google?</h3><p>Your site will be built so Google can read it, and I can clean up your Google Business Profile too. I won't promise a ranking. Nobody honestly can.</p></div>
   </div>
 </section>
 
-<section class="block" id="services" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2>What you get</h2>
-      <p>Three pieces that work as one system. No jargon, no lock-in, no mystery invoices.</p>
-    </div>
-    <div class="offers">
-      <div class="offer rv">
-        <div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2D7FF9" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
-        <h3>Website</h3>
-        <p>Fast, mobile-first, and built by hand for your business. No templates, no page builders. You own every file.</p>
-      </div>
-      <div class="offer rv">
-        <div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2D7FF9" stroke-width="2"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <h3>Google Business Profile</h3>
-        <p>Where most customers actually find you. Optimized, maintained, and fed so you show up when it counts.</p>
-      </div>
-      <div class="offer rv">
-        <div class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2D7FF9" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2Z"/></svg></div>
-        <h3>Review System</h3>
-        <p>QR-driven and tracked. Happy customers actually leave reviews instead of just meaning to.</p>
-      </div>
-    </div>
-    <p class="price-line rv">Packages from <b>$700</b> · Monthly care plans available</p>
+<section class="ryan" id="ryan" aria-labelledby="ryan-h">
+  <img src="img/ryan-600.webp" srcset="img/ryan-600.webp 600w, img/ryan-1000.webp 1000w" sizes="(max-width:900px) 100vw, 42vw" width="1000" height="1500" alt="Ryan Forrestal" loading="lazy" decoding="async">
+  <div><h2 id="ryan-h">I'm Ryan. You'll deal with me the whole way.</h2>
+  <p>I spent 12 years in a local insurance office and ran it day to day for the last five. I know what it's like when the next customer is whoever is on the phone.</p>
+  <p>Since 2017 I've also worked as an actor and host, on camera for more than 100 companies. The job is always the same: work out what makes this one different, then get it across in a few seconds. A good website has the same job.</p>
+  <p>Now I build them from Casselberry, for businesses around Orlando and well beyond it. There's no account manager and no ticket queue. You text me, and I answer.</p></div>
+</section>
+<section class="talk" id="talk">
+  <h2>Tell me about your business.</h2>
+  <p>Text is fastest. Send me the name, plus your current site if you have one, and I'll take a look before we talk.</p>
+  <a class="num" href="tel:+14075925216">407-592-5216</a>
+  <div class="acts">
+    <a class="btn" href="sms:+14075925216?body=Hi%20Ryan%2C%20I%20saw%20your%20site.%20My%20business%20is%20">Text me</a>
+    <a class="btn ghost" href="tel:+14075925216">Call me</a>
+    <a class="btn ghost" href="mailto:ryan@rfdigitalagency.com?subject=Website">ryan@rfdigitalagency.com</a>
   </div>
 </section>
-
-<section class="block why">
-  <div class="wrap why-grid">
-    <div class="portrait rv"><img src="assets/ryan.jpg" alt="Ryan Forrestal, founder of RF Digital"></div>
-    <div class="rv">
-      <h2>Why RF</h2>
-      <p><strong>I ran a local business for 13 years before I built websites for them.</strong> I know what actually brings customers through the door, because I spent over a decade answering that phone myself.</p>
-      <p>You'll always talk to me, not a ticket queue. And you'll always own everything I build, the domain, the site, the profile. If we ever part ways, it all stays yours.</p>
-      <p class="sig">Ryan Forrestal <span>Founder, RF Digital · Casselberry, FL</span></p>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="process">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2>How it works</h2>
-      <p>Three steps. About a week. No homework for you beyond one conversation.</p>
-    </div>
-    <div class="steps">
-      <div class="step rv"><h3>A 20-minute call</h3><p>Your services, your hours, your photos, what makes your shop yours.</p></div>
-      <div class="step rv"><h3>I build it</h3><p>Site, profile, and review funnel, crafted by hand. You review, I refine.</p></div>
-      <div class="step rv"><h3>You're live in a week</h3><p>Launched, indexed, and findable. Then I keep it healthy month to month.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="block contact" id="contact">
-  <div class="wrap">
-    <h2 class="rv">Let's get you found.</h2>
-    <p class="sub rv">Text is fastest. Tell me your business name and I'll take a look before we even talk.</p>
-    <div class="contact-btns rv">
-      <a class="btn" href="sms:+14075925216?body=Hi%20Ryan%2C%20I%20saw%20the%20RF%20Digital%20site.%20My%20business%20is%20">Text me</a>
-      <a class="btn ghost" href="https://wa.me/14075925216?text=Hi%20Ryan%2C%20I%20saw%20the%20RF%20Digital%20site." target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn ghost" href="mailto:ryan@rfdigitalagency.com?subject=Website%20inquiry">Email</a>
-    </div>
-    <p class="tel-line rv">Prefer to talk? <a href="tel:+14075925216">(407) 592-5216</a></p>
-    <p class="serve rv">Serving Casselberry, Oviedo, Winter Springs, and Greater Orlando</p>
-  </div>
-</section>
-
+</main>
 <footer>
-  <div class="wrap">
-    <a class="brand" href="#" style="text-decoration:none"><img src="assets/logo.png" alt="RF Digital">RF DIGITAL</a>
-    <p>RF Digital · Casselberry, FL · <span id="yr"></span></p>
-  </div>
+  <p>RF Digital Agency, Casselberry, Florida</p>
+  <a href="fibersprung.html">FiberSprung</a><a href="oviedo-car-care.html">Oviedo Car Care</a><a href="https://wa.me/14075925216">WhatsApp</a>
 </footer>
-
-<a class="pill" id="pill" href="sms:+14075925216?body=Hi%20Ryan%2C%20I%20saw%20the%20RF%20Digital%20site.%20My%20business%20is%20">
-  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-  Text me
-</a>
-
-<script>
-document.getElementById('yr').textContent = new Date().getFullYear();
-
-// header border on scroll + sticky pill
-const hd = document.getElementById('hd'), pill = document.getElementById('pill');
-addEventListener('scroll', () => {
-  hd.classList.toggle('scrolled', scrollY > 8);
-  pill.classList.toggle('on', scrollY > innerHeight * .6);
-}, {passive:true});
-
-// reveal on scroll
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-}), {threshold:.12});
-document.querySelectorAll('.rv').forEach(el => io.observe(el));
-
-// magnetic hover on primary buttons (skipped for touch / reduced motion)
-const fine = matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(fine) document.querySelectorAll('.btn.magnetic').forEach(b => {
-  b.addEventListener('mousemove', e => {
-    const r = b.getBoundingClientRect();
-    b.style.transform = `translate(${(e.clientX-r.left-r.width/2)*.12}px, ${(e.clientY-r.top-r.height/2)*.22}px)`;
-  });
-  b.addEventListener('mouseleave', () => b.style.transform = '');
-});
-
-// capabilities showcase loop
-(function(){
-  const stage = document.querySelector('.cap-stage');
-  if(!stage) return;
-  const scenes = [...stage.querySelectorAll('.scene')];
-  const cursor = document.getElementById('cursor');
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const wait = ms => new Promise(r => setTimeout(r, ms));
-
-  if(reduced){ scenes[0].classList.add('on'); return; }
-
-  function moveCursorTo(el){
-    const s = stage.getBoundingClientRect(), r = el.getBoundingClientRect();
-    cursor.style.left = (r.left - s.left + r.width/2 - 11) + 'px';
-    cursor.style.top  = (r.top  - s.top  + r.height/2 - 11) + 'px';
-  }
-
-  let started = false;
-  const io = new IntersectionObserver(es => {
-    if(es[0].isIntersecting && !started){ started = true; run(); io.disconnect(); }
-  }, {threshold:.3});
-  io.observe(stage);
-
-  async function show(i){
-    scenes.forEach(s => s.classList.remove('on','out'));
-    scenes[i].classList.add('on');
-    await wait(60);
-  }
-  async function hide(i){
-    scenes[i].classList.add('out'); scenes[i].classList.remove('on');
-    await wait(480);
-  }
-
-  async function run(){
-    while(true){
-      // scene 0: three buttons, cursor clicks one
-      await show(0);
-      const btns = scenes[0].querySelectorAll('.cap-btn');
-      cursor.classList.add('show');
-      await wait(500);
-      const pick = btns[1]; // "Call us"
-      moveCursorTo(pick); await wait(650);
-      cursor.classList.add('tap'); pick.classList.add('hit'); await wait(200);
-      cursor.classList.remove('tap'); await wait(700);
-      cursor.classList.remove('show');
-      await hide(0); pick.classList.remove('hit');
-
-      // scene 1: appointment form
-      await show(1); await wait(2100); await hide(1);
-
-      // scene 2: payment
-      await show(2);
-      const payBtn = scenes[2].querySelector('.cap-cta');
-      moveCursorTo(payBtn); cursor.classList.add('show'); await wait(900);
-      cursor.classList.add('tap'); payBtn.style.transform='scale(.97)'; await wait(200);
-      cursor.classList.remove('tap'); payBtn.style.transform=''; cursor.classList.remove('show');
-      await wait(700); await hide(2);
-
-      // scene 3: chat
-      await show(3); await wait(2300); await hide(3);
-    }
-  }
-})();
-
-// signature: search demo typing loop
-const scenarios = [
-  {q:'smoke shop near me', name:'Mike Smoke Shop 2', meta:'Casselberry, FL · Open until 11 PM'},
-  {q:'barbershop casselberry fl', name:'Fancy Cuts Barbershop', meta:'Casselberry, FL · Walk-ins welcome'},
-  {q:'auto repair oviedo', name:'Oviedo Car Care', meta:'Oviedo, FL · Open 8 AM – 6 PM'}
-];
-const typed = document.getElementById('typed'), result = document.getElementById('result'),
-      rname = document.getElementById('rname'), rmeta = document.getElementById('rmeta');
-const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(reduced){ typed.textContent = scenarios[0].q; result.classList.add('show'); }
-else{
-  let s = 0;
-  (async function loop(){
-    const sc = scenarios[s % scenarios.length]; s++;
-    result.classList.remove('show');
-    typed.textContent = '';
-    await pause(500);
-    for(const ch of sc.q){ typed.textContent += ch; await pause(46 + Math.random()*54); }
-    await pause(380);
-    rname.textContent = sc.name; rmeta.textContent = sc.meta;
-    result.classList.add('show');
-    await pause(3400);
-    loop();
-  })();
-  function pause(ms){ return new Promise(r => setTimeout(r, ms)); }
-}
-</script>
+<div class="reach"><a href="sms:+14075925216?body=Hi%20Ryan%2C%20I%20saw%20your%20site.%20My%20business%20is%20">Text Ryan</a><a href="tel:+14075925216">Call</a></div>
+<script src="js/site.js" defer></script>
 </body>
 </html>
