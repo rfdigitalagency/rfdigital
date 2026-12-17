@@ -189,8 +189,8 @@ h3{font-size:1.25rem;line-height:1.25;font-weight:700;font-stretch:106%}
 .steps li:nth-child(3){border-color:var(--blue)}
 .steps h3::before{content:counter(s) ". "}
 .steps p{margin-top:8px;color:var(--soft);font-size:1rem;max-width:22em}
-.asks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(28px,4vw,64px);margin-top:clamp(56px,7vw,104px)}
-.asks p{margin-top:8px;color:var(--soft)}
+.asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(32px,7vw,112px);margin-top:clamp(56px,7vw,104px)}
+.asks p{max-width:36em;margin-top:8px;color:var(--soft)}
 
 /* ---------- Ryan ---------- */
 .ryan{background:#000;color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
